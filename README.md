@@ -53,6 +53,13 @@ python figures_py/make_fig2.py     # Fig. 2 metrics vs. SNR (reads results/summa
 
 All settings (STFT, bands, SNRs, baseline parameters, seed) are in `se_default_params.m`.
 
+To check the reported numbers without retraining (needs the data from section 2 and the PESQ environment):
+
+```matlab
+verify_results       % recomputes summary.csv, checks the mixture SNRs, re-scores 5 random files, counts parameters
+verify_results(20)   % re-scores 20 random files instead
+```
+
 ## 4. Outputs and where each appears in the paper
 
 | File | Paper |
@@ -84,6 +91,7 @@ prep_data.m              data preparation (stages: noise, test, train, all)
 train_models.m           training (gru, ff, both); caches features in data/train_features.mat
 evaluate.m               baselines + models, PESQ/STOI/SI-SDR scoring, complexity, audio samples
 make_fig3.m              spectrogram figure
+verify_results.m         independent checks of the reported results
 se_default_params.m      all parameters
 src/model/               ERB band bank, band features
 src/enhancement/         se_proposed, se_spectral_subtraction (B1), se_wiener (B2)
