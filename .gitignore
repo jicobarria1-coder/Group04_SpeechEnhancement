@@ -1,0 +1,6 @@
+# Data must be downloaded separately (see README, section 2)
+data/
+*.zip
+logs/
+*.asv
+__pycache__/
