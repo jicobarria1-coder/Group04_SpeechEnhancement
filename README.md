@@ -107,8 +107,3 @@ tests/                   basic unit tests: runtests('tests')
 The noisy and enhanced samples in `results/audio_samples/` contain DEMAND noise, so they are shared
 under CC BY-SA 3.0 (ShareAlike). The clean speech is from VoiceBank (CC BY 4.0). Cite both corpora
 when reusing them.
-
-## 8. AI use
-
-Code in this repository was written with help from Claude (Anthropic) and run on the authors'
-computer. See the paper's AI Use Disclosure appendix.
